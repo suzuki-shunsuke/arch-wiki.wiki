@@ -6,3 +6,4 @@
 * [yaourtのインストール](https://github.com/suzuki-shunsuke/arch-way/wiki/install-yaourt)
 * [Setup 2 - Goに依存しないソフトウェアのインストール](https://github.com/suzuki-shunsuke/arch-way/wiki/setup2)
 * [Setup 3 - Goに依存したソフトウェアのインストール](https://github.com/suzuki-shunsuke/arch-way/wiki/setup3)
+* [自動化できない処理](manual-install)
