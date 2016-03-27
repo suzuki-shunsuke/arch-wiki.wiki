@@ -11,6 +11,7 @@
   * fcitxのインストール
   * networkmanager-appletのインストール
 * urxvtのインストール
+* タッチパッドドライバのインストール
 
 ```
 $ ansible-playbook setup1.yml --ask-become-pass
