@@ -13,6 +13,7 @@
   * networkmanager-appletのインストール
 * urxvtのインストール
 * タッチパッドドライバのインストール
+* alsa-utilsのインストール(これがないと音出ない)
 
 ```
 $ ansible-playbook setup1.yml --ask-become-pass
