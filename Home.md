@@ -2,3 +2,7 @@
 
 * [ベースシステムのインストール](https://github.com/suzuki-shunsuke/arch-way/wiki/install-base-system)
 * [Ansibleのインストール](https://github.com/suzuki-shunsuke/arch-way/wiki/install-ansible)
+* [X環境の構築](https://github.com/suzuki-shunsuke/arch-way/wiki/install-x)
+* [yaourtのインストール](https://github.com/suzuki-shunsuke/arch-way/wiki/install-yaourt)
+* [Setup 2 - Goに依存しないソフトウェアのインストール](https://github.com/suzuki-shunsuke/arch-way/wiki/setup2)
+* [Setup 3 - Goに依存したソフトウェアのインストール](https://github.com/suzuki-shunsuke/arch-way/wiki/setup3)
