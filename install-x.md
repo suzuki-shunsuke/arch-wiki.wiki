@@ -3,7 +3,12 @@
 ベースシステムをインストール後にDMとWMをインストールし、X環境で作業できるようにする
 
 * ミラーの更新
+* システムの全てのパッケージのアップデート
+* wget, git, vimのインストール
+* LightDMのインストール
+* Openboxのインストール
+* urxvtのインストール
 
 ```
-
+$ ansible-playbook setup1.yml --ask-become-pass
 ```
