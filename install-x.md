@@ -6,7 +6,10 @@
 * システムの全てのパッケージのアップデート
 * wget, git, vimのインストール
 * LightDMのインストール
-* Openboxのインストール
+* Openboxのインストール及び設定
+  * tint2のインストール及び設定
+  * fcitxのインストール
+  * networkmanager-appletのインストール
 * urxvtのインストール
 
 ```
