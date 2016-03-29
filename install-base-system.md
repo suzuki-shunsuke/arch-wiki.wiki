@@ -22,15 +22,56 @@
 
 ---
 
+## UEFIでブートしているかのテスト
+
 ```
-efivar -l  # UEFIでブートしているかのテスト
-ping -c 3 www.google.com  # ネットワークのテスト
-ping -c 3 8.8.8.8  # ネットワークのテスト
-lsblk  # デバイスの確認
-parted /dev/sda  # パーティショニング
-(parted) mklabel msdos  # MBR/msdos パーティションテーブルを新しく作成
+efivar -l
+```
+
+## ネットワークのテスト
+
+```
+ping -c 3 www.google.com
+ping -c 3 8.8.8.8
+```
+
+## パーティショニング
+
+```
+lsblk  # どのドライブ(/dev/sda とか)にインストールするか確認
+parted /dev/sda
+```
+
+### BIOS
+
+#### パーティションテーブルの作成
+
+```
+(parted) mklabel msdos
+```
+
+#### パーティションの作成
+
+```
 (parted) mkpart primary ext4 1MiB 100%  # ディスク容量を全て使用する単一のプライマリパーティションを作成
 (parted) set 1 boot on
+```
+
+
+BI
+
+予め作成済みとする
+
+
+### BIOS
+
+
+### UEFI
+
+```
+parted /dev/sda  # パーティショニング
+(parted) mklabel msdos  # MBR/msdos パーティションテーブルを新しく作成
+
 mkfs.ext4 /dev/sda1  # ext4ファイルシステムの作成
 mount /dev/sda1 /mnt  # マウント
 vi /etc/pacman.d/mirrorlist  # ミラーリストの更新
