@@ -42,20 +42,10 @@ lsblk  # どのドライブ(/dev/sda とか)にインストールするか確認
 parted /dev/sda
 ```
 
-### BIOS
+* [BIOSでのパーティショニング](https://github.com/suzuki-shunsuke/arch-way/wiki/partittion.bios)
+* [UEFIでのパーティショニング](https://github.com/suzuki-shunsuke/arch-way/wiki/partittion.uefi)
 
-#### パーティションテーブルの作成
 
-```
-(parted) mklabel msdos
-```
-
-#### パーティションの作成
-
-```
-(parted) mkpart primary ext4 1MiB 100%  # ディスク容量を全て使用する単一のプライマリパーティションを作成
-(parted) set 1 boot on
-```
 
 
 BI
