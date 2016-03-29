@@ -45,36 +45,65 @@ parted /dev/sda
 * [BIOSでのパーティショニング](https://github.com/suzuki-shunsuke/arch-way/wiki/partittion.bios)
 * [UEFIでのパーティショニング](https://github.com/suzuki-shunsuke/arch-way/wiki/partittion.uefi)
 
-
-
-
-BI
-
-予め作成済みとする
-
-
-### BIOS
-
-
-### UEFI
+## マウント
 
 ```
-parted /dev/sda  # パーティショニング
-(parted) mklabel msdos  # MBR/msdos パーティションテーブルを新しく作成
+mount /dev/sda1 /mnt
+```
 
-mkfs.ext4 /dev/sda1  # ext4ファイルシステムの作成
-mount /dev/sda1 /mnt  # マウント
-vi /etc/pacman.d/mirrorlist  # ミラーリストの更新
-pacstrap -i /mnt base base-devel  # ベースシステムのインストール
-genfstab -U /mnt >> /mnt/etc/fstab  # fstab の生成
-arch-chroot /mnt /bin/bash  # chroot を使って新しくインストールされたシステムに入る
+## ミラーリストの更新
 
+```
+vi /etc/pacman.d/mirrorlist
+```
+
+## ベースシステムのインストール
+
+```
+pacstrap -i /mnt base base-devel
+```
+
+## fstab の生成
+
+```
+genfstab -U /mnt >> /mnt/etc/fstab
+```
+
+## chroot を使って新しくインストールされたシステムに入る
+
+```
+arch-chroot /mnt /bin/bash
+```
+
+## ネットワーク設定
+
+```
 pacman -S networkmanager  # 再起動後にネットワークに接続できるようにする
-passwd  # rootのパスワードの設定
-pacman -S intel-ucode  # マイクロコードのアップデートを有効化
+```
+
+## rootのパスワード設定
+
+```
+passwd
+```
+
+## マイクロコードのアップデートを有効化
+
+```
+pacman -S intel-ucode
+```
+
+## ブートローダのインストール
+
+```
 pacman -S grub os-prober
 grub-install /dev/sda  # ブートローダをインストール
 grub-mkconfig -o /boot/grub/grub.cfg  # grub.cfgの作成
+```
+
+## 再起動
+
+```
 exit  # chrootを抜ける
 reboot  # 再起動
 ```
