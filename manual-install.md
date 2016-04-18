@@ -13,6 +13,7 @@ Ansibleなどで自動化できない部分
 * 外部モニタ設定
 * fzfのインストール
 * ghqのインストール
+* hubのインストール
 
 ## vim, zshプラグインのインストール 
 
@@ -46,3 +47,7 @@ goに依存
 ```
 $ go get github.com/motemen/ghq
 ```
+
+## hubのインストール
+
+https://github.com/github/hub#source
