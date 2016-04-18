@@ -11,6 +11,8 @@ Ansibleなどで自動化できない部分
 * 音量チェック
 * フォントサイズの調整(環境依存)
 * 外部モニタ設定
+* fzfのインストール
+* ghqのインストール
 
 ## vim, zshプラグインのインストール 
 
@@ -29,4 +31,18 @@ $ sudo visudo
 ```
 shunsuke ALL = NOPASSWD: /usr/sbin/shutdown
 shunsuke ALL = NOPASSWD: /usr/bin/systemctl
+```
+
+## fzfのインストール
+
+https://github.com/junegunn/fzf#using-git-recommended
+
+installスクリプトを実行
+
+## ghqのインストール
+
+goに依存
+
+```
+$ go get github.com/motemen/ghq
 ```
