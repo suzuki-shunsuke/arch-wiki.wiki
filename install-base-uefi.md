@@ -52,7 +52,7 @@
 title          Arch Linux
 linux          /vmlinuz-linux
 initrd         /initramfs-linux.img
-options        root=/dev/sdaX rw
+options        root=/dev/sda2 rw
 ```
 
 /boot/loader/loader.conf
@@ -61,4 +61,3 @@ options        root=/dev/sdaX rw
 default  arch
 timeout  0
 ```
-
