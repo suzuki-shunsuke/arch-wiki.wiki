@@ -31,7 +31,7 @@
 
 # arch-chroot /mnt /bin/bash
 
-# pacman -S NetworkManager
+# pacman -S networkmanager
 
 # passwd
 
