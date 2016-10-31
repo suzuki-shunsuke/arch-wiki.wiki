@@ -23,4 +23,15 @@
 * i3
   * [i3 wm タイル型ウィンドウマネージャを使う](http://malkalech.com/i3_window_manager)
 * Blackbox [2005年で開発が止まっているらしい](https://wiki.archlinuxjp.org/index.php/Blackbox)
+* Sawfish
+  * ちょっと厳しい
+  * [GitHub](https://github.com/SawfishWM/sawfish)
+  * [公式Wiki](http://sawfish.wikia.com/wiki/Main_Page)
+  * [Arch Wiki](https://wiki.archlinuxjp.org/index.php/Sawfish)
+* icewm
+  * 検索するとそこそこ引っかかる(古いけど)
+  * [Arch Wiki](https://wiki.archlinuxjp.org/index.php/IceWM)
+* pekwm
+  * [Arch Wiki](https://wiki.archlinuxjp.org/index.php/PekWM)
+  * [デスクトップ向けLinux紹介サイト](http://installlinux.jimdo.com/%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97%E7%92%B0%E5%A2%83/pekwm/)
 * Openbox
