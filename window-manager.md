@@ -14,4 +14,8 @@
   * [Arch Wiki](https://wiki.archlinuxjp.org/index.php/Twm)
   * [Qiita 軽量ウィンドウマネージャーtwmを使う](http://qiita.com/draftcode/items/5265078459b6d173457f)
 * xmonad
+* JWM
+  * 割と開発されてそう
+  * [Arch Wiki](https://wiki.archlinuxjp.org/index.php/JWM)
+  * [デスクトップ向けLinux紹介サイト](http://installlinux.jimdo.com/%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97%E7%92%B0%E5%A2%83/jwm/)
 * Openbox
