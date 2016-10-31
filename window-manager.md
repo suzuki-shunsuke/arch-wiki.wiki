@@ -8,6 +8,7 @@
   * [wikipedia](https://ja.wikipedia.org/wiki/Dwm_(%E3%82%A6%E3%82%A3%E3%83%B3%E3%83%89%E3%82%A6%E3%83%9E%E3%83%8D%E3%83%BC%E3%82%B8%E3%83%A3))
   * [日本タイル型ウィンドウマネージャ推進委員会](https://ja.osdn.net/projects/tilingwm/wiki/dwm)
 * ratpoison
+  * [Arch Wiki](https://wiki.archlinuxjp.org/index.php/Ratpoison)
   * [ratpoisonで快適操作](http://blog.asial.co.jp/386)
 * twm
   * [Arch Wiki](https://wiki.archlinuxjp.org/index.php/Twm)
