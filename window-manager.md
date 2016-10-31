@@ -1,5 +1,6 @@
 * [A Memory Comparison of Light Linux Desktops](https://l3net.wordpress.com/2013/03/17/a-memory-comparison-of-light-linux-desktops/)
 * [「Linux デスクトップメモリ使用量の調査」が超大作でスゴイ](http://www.softantenna.com/wp/software/memory-comparision-of-linux-desktops/)
+* [日本タイル型ウィンドウマネージャ推進委員会](https://ja.osdn.net/projects/tilingwm/wiki/FrontPage)
 * tinywm
   * [2007年のブログ](http://d.hatena.ne.jp/yaske/20071016/p2)
 * [wm2](http://www.all-day-breakfast.com/wm2/)
