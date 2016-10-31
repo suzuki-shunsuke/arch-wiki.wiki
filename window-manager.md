@@ -18,4 +18,6 @@
   * 割と開発されてそう
   * [Arch Wiki](https://wiki.archlinuxjp.org/index.php/JWM)
   * [デスクトップ向けLinux紹介サイト](http://installlinux.jimdo.com/%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97%E7%92%B0%E5%A2%83/jwm/)
+* i3
+  * [i3 wm タイル型ウィンドウマネージャを使う](http://malkalech.com/i3_window_manager)
 * Openbox
