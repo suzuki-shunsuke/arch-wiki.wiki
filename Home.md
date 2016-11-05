@@ -10,3 +10,4 @@
 * [デスクトップ通知の設定](https://github.com/suzuki-shunsuke/arch-way/wiki/notify-config)
 * [使えそうなWindow Manager一覧](https://github.com/suzuki-shunsuke/arch-way/wiki/window-manager)
 * [音が出ない場合](https://github.com/suzuki-shunsuke/arch-way/wiki/sound-trouble)
+* [外部モニタ設定](https://github.com/suzuki-shunsuke/arch-way/wiki/%E5%A4%96%E9%83%A8%E3%83%A2%E3%83%8B%E3%82%BF%E8%A8%AD%E5%AE%9A)
