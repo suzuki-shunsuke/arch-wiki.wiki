@@ -8,3 +8,4 @@
 * [Setup 3 - Goに依存したソフトウェアのインストール](https://github.com/suzuki-shunsuke/arch-way/wiki/setup3)
 * [自動化できない処理](manual-install)
 * [デスクトップ通知の設定](https://github.com/suzuki-shunsuke/arch-way/wiki/notify-config)
+* [使えそうなWindow Manager一覧](https://github.com/suzuki-shunsuke/arch-way/wiki/window-manager)
