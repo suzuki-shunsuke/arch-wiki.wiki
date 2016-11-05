@@ -9,3 +9,4 @@
 * [自動化できない処理](manual-install)
 * [デスクトップ通知の設定](https://github.com/suzuki-shunsuke/arch-way/wiki/notify-config)
 * [使えそうなWindow Manager一覧](https://github.com/suzuki-shunsuke/arch-way/wiki/window-manager)
+* [音が出ない場合](https://github.com/suzuki-shunsuke/arch-way/wiki/sound-trouble)
